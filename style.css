@@ -1,0 +1,48 @@
+:root{
+  --lime:#D7FF3E;
+  --black:#0A0A0A;
+  --card:#141414;
+  --text:#F5F5F0;
+  --muted:#9B9B93;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,sans-serif;
+  background:var(--black);color:var(--text);line-height:1.8;
+  direction:rtl;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:28px 0;border-bottom:1px solid #222}
+header .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;font-size:1.25rem;letter-spacing:.5px;color:var(--text);text-decoration:none}
+.logo span{color:var(--lime)}
+.tag{color:var(--muted);font-size:.85rem}
+.hero{padding:56px 0 32px}
+.kicker{color:var(--lime);font-weight:600;font-size:.95rem;margin-bottom:10px}
+h1{font-size:2rem;line-height:1.35;margin-bottom:14px}
+.lead{color:var(--muted);font-size:1.05rem;max-width:60ch}
+section{padding:26px 0}
+h2{font-size:1.25rem;margin-bottom:14px;color:var(--lime)}
+.card{background:var(--card);border:1px solid #222;border-radius:14px;padding:24px 26px;margin-bottom:18px}
+ul{list-style:none}
+ul li{padding-right:26px;position:relative;margin-bottom:10px}
+ul li::before{content:"–";color:var(--lime);position:absolute;right:0;font-weight:700}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.meta .card{margin:0;padding:18px 20px}
+.meta b{display:block;color:var(--muted);font-weight:500;font-size:.82rem;margin-bottom:4px}
+.steps li{margin-bottom:12px}
+.cta{display:block;text-align:center;background:var(--lime);color:#000;font-weight:700;font-size:1.1rem;
+  padding:18px 28px;border-radius:14px;text-decoration:none;margin:30px 0 10px;transition:opacity .15s}
+.cta:hover{opacity:.85}
+.cta-note{text-align:center;color:var(--muted);font-size:.85rem;margin-bottom:20px}
+.roles{display:grid;gap:18px;margin-top:10px}
+.role-card{display:block;background:var(--card);border:1px solid #222;border-radius:14px;padding:26px;text-decoration:none;color:var(--text);transition:border-color .15s}
+.role-card:hover{border-color:var(--lime)}
+.role-card h3{font-size:1.2rem;margin-bottom:8px}
+.role-card p{color:var(--muted);font-size:.95rem}
+.role-card .go{color:var(--lime);font-weight:600;margin-top:12px;display:inline-block}
+footer{border-top:1px solid #222;margin-top:40px;padding:30px 0 40px;color:var(--muted);font-size:.85rem}
+footer a{color:var(--muted)}
+footer .co{color:var(--text);font-weight:600;margin-bottom:6px}
+@media(max-width:520px){h1{font-size:1.55rem}}
